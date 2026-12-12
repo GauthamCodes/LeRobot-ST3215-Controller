@@ -343,3 +343,9 @@ MIT License — free to use and modify.
 - [Waveshare](https://www.waveshare.com) — Hardware and Python SDK
 - [Feetech](http://www.feetechrc.com) — ST3215 Servo
 - [LeRobot](https://github.com/huggingface/lerobot) — Inspiration for the manipulator design
+
+---
+
+## License
+
+MIT. See [LICENSE](LICENSE).
